@@ -23,7 +23,7 @@ Now you've installed the dependencies, you can run some commands!
 **Note** Make sure you are in the dot repository folder! None of the commands will work if you aren't!
 
 # After you've built
-Okay, so you've built Dot for Windows, or Mac, or even Linux; you can use the <enter os name here>-unpacked to launch it directly, or use the Dot Setup to install it on other machines.
+Okay, so you've built Dot for Windows, or Mac, or even Linux; you can use the [enter os name here]-unpacked to launch it directly, or use the Dot Setup to install it on other machines.
 
 ## FAQ
 
