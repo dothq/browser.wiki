@@ -10,4 +10,12 @@ Open the `dot-browser` folder. Here you should see a few folders, find the `wexo
 In your shell, type `npm install` to install all the dependencies. This should take around 5 to 30 minutes, based on the type of machine. You will have to re-do this process if you are planning on updating Wexond (Our Browser Engine).
 
 ## Step #4
-Now you've installed the dependencies, you can follow the rest of the guide on the Wexond repo, [which you can find here](https://github.com/wexond/wexond#other-commands).
+Now you've installed the dependencies, you can run some commands!
+
+| Command     | Description |
+| ---      | ---       |
+| `npm run dev` | Runs Development mode, most used in this case. |
+| `npm run compile-win32`     | Compile Dot for Windows Machines. |
+| `npm run compile-darwin`     | Compile Dot for MacOS Machines. |
+| `npm run compile-linux`     | Compile Dot for Linux Machines. |
+| `npm run start`     | Just starts Electron, development server is not loaded. |
