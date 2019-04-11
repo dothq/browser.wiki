@@ -19,3 +19,15 @@ Now you've installed the dependencies, you can run some commands!
 | `npm run compile-darwin`     | Compile Dot for MacOS Machines. |
 | `npm run compile-linux`     | Compile Dot for Linux Machines. |
 | `npm run start`     | Just starts Electron, development server is not loaded. |
+
+**Note** Make sure you are in the dot repository folder! None of the commands will work if you aren't!
+
+# After you've built
+Okay, so you've built Dot for Windows, or Mac, or even Linux; you can use the <enter os name here>-unpacked to launch it directly, or use the Dot Setup to install it on other machines.
+
+## FAQ
+
+| Question     | Answer |
+| ---      | ---       |
+| I get a GitHub token error, what do I do? | Just ignore it, everything should've compiled fine. |
+| I get a JSON error, what do I do? | Check if your package.json file has any weird characters in it, maybe a funny é is in it. |
