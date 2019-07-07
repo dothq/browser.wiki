@@ -1,5 +1,8 @@
 # Planning on building Dot?
 
+## ⚠ Important
+Running `npm install` will fail on building node-gyp components if your node version is version `12 or greater`. Please ensure that version `11` is installed before continuing with the build process.
+
 ## Step #1
 Your going to want to git clone our repo, you can open any shell or cmd prompt and type `git clone https://github.com/EnderAndFireDev/dot-browser`. **Git must be installed on your Machine, and to PATH.**
 
