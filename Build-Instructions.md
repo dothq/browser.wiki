@@ -1,10 +1,13 @@
 # Planning on building Dot?
 
+## ⚠ Important
+Running `npm install` will fail on building node-gyp components if your node version is version `12 or greater`. Please ensure that version `11` is installed before continuing with the build process.
+
 ## Step #1
-Your going to want to git clone our repo, you can open any shell or cmd prompt and type `git clone https://github.com/EnderAndFireDev/dot-browser`. **Git must be installed on your Machine, and to PATH.**
+You're going to want to git clone our repo, you can open any shell or cmd prompt and type `git clone https://github.com/EnderAndFireDev/dot-browser`. **Git must be installed on your Machine, and to PATH.**
 
 ## Step #2
-Open the `dot-browser` folder. Here you should see a few folders, find the `wexond` folder. Now `Shift + Right Click` in the window. Click on `Open command window here` or `Open powershell window here`.
+Open the `dot-browser` folder. Here you should see a few folders, find the `wexond` folder. Now `Shift + Right Click` in the window. Click on `Open command window here` or `Open PowerShell window here`.
 
 ## Step #3
 In your shell, type `npm install` to install all the dependencies. This should take around 5 to 30 minutes, based on the type of machine. You will have to re-do this process if you are planning on updating Wexond (Our Browser Engine).
